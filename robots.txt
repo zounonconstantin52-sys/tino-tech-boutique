@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Sitemap: https://tino-tech-boutique.netlify.app/sitemap.xml

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/png" href="/images/logo-tino-tech.png">
+<title>TINO-TECH | Boutique en ligne, électronique & services techniques au Bénin</title>
+<meta name="description" content="TINO-TECH est une boutique en ligne au Bénin et un service technique en électronique et informatique : vente d’articles, réparation et maintenance d’appareils électroniques, installations solaires et antennes.">
+<meta name="keywords" content="TINO-TECH, TINO TECH, boutique en ligne Bénin, technicien électronique Bénin, technicien informatique Bénin, réparation appareils électroniques, maintenance électronique, installation solaire Bénin, installation antenne Bénin, accessoires Bénin">
+<link rel="canonical" href="https://tino-tech-boutique.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TINO-TECH — Boutique en ligne au Bénin">
+<meta property="og:description" content="TINO-TECH : boutique en ligne au Bénin et services de réparation, maintenance, informatique, installations solaires et antennes.">
+<meta property="og:url" content="https://tino-tech-boutique.netlify.app/">
+<meta property="og:site_name" content="TINO-TECH">
+<meta property="og:image" content="https://tino-tech-boutique.netlify.app/images/logo-tino-tech.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TINO-TECH — Boutique en ligne au Bénin">
+<meta name="twitter:description" content="Articles, accessoires et électronique au Bénin. Stock et commandes disponibles.">
+<meta name="twitter:image" content="https://tino-tech-boutique.netlify.app/images/logo-tino-tech.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7f7f4;color:#161616;padding-bottom:78px}
+.top{background:#111;color:#fff;text-align:center;padding:9px;font-weight:900;font-size:13px}
+header{background:#111;color:#fff;position:sticky;top:0;z-index:10;padding:14px 18px}.nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}.brand img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:#fff}.logo{font-size:25px;font-weight:900}.logo span{color:#e0aa2e}.wa{color:#fff;text-decoration:none;font-weight:800}
+.hero{background:linear-gradient(135deg,#111,#2b2b2b);color:#fff;text-align:center;padding:34px 18px}.hero h1{margin:0 0 8px;font-size:31px}.hero p{margin:0;color:#ddd}.wrap{max-width:1120px;margin:auto;padding:22px 18px}
+.section-title{font-size:25px;margin:5px 0 18px}.catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 8px 25px #00000012}.card-img{width:100%;height:320px;object-fit:cover;background:#f3f3f1;display:block}.card-body{padding:17px}.tag{display:inline-block;padding:7px 10px;border-radius:18px;font-size:12px;font-weight:900;margin-bottom:8px}.stock{background:#e5f6e9;color:#17672f}.order{background:#fff0d8;color:#995d00}.new{background:#111;color:#ffd34e}.name{font-size:21px;font-weight:900;margin:4px 0 7px}.desc{color:#666;line-height:1.4;font-size:14px;min-height:40px}.prices{display:flex;align-items:baseline;gap:10px;margin:12px 0}.price{font-size:27px;font-weight:900;color:#996b00}.old{text-decoration:line-through;color:#888}.btn{display:block;width:100%;border:0;border-radius:11px;padding:14px;text-align:center;text-decoration:none;font-weight:900;background:#171717;color:#fff;cursor:pointer}.btn.gold{background:#d6a125;color:#111}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:25px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #00000010}.detail-img{width:100%;height:540px;object-fit:cover;background:#f3f3f1;display:block}.gallery{display:flex;gap:9px;flex-wrap:wrap;padding:10px 0}.thumb{width:72px;height:72px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer}.thumb.active{border-color:#d6a125}.colors{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.colorBtn{border:1px solid #ccc;background:#fff;border-radius:18px;padding:8px 12px;font-weight:800;cursor:pointer}.colorBtn.active{border-color:#d6a125;background:#fff7df}.detail-body{padding:28px}.back{display:inline-block;margin-bottom:15px;color:#76530b;text-decoration:none;font-weight:800}.detail h2{font-size:34px;line-height:1.1;margin:8px 0}.statusbox{padding:14px;border-radius:12px;margin:16px 0;font-weight:900}.statusbox.stock{background:#e7f6eb;color:#17672f}.statusbox.order{background:#fff0d8;color:#995d00}.features{list-style:none;padding:0}.features li{padding:9px 0;border-bottom:1px solid #eee}.qtyrow{display:flex;justify-content:space-between;align-items:center;margin:18px 0}.qty{display:flex;border:1px solid #ccc;border-radius:10px;overflow:hidden}.qty button{border:0;width:42px;font-size:22px}.qty span{width:45px;text-align:center;padding:10px;font-weight:900}.form{margin-top:20px;padding-top:18px;border-top:1px solid #eee}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:13px;font-weight:900;margin:10px 0 6px}input{width:100%;padding:13px;border:1px solid #ccc;border-radius:9px;font-size:15px}.total{display:flex;justify-content:space-between;font-weight:900;font-size:20px;margin:18px 0}.confirm-note{margin-top:10px;text-align:center;color:#666;font-size:13px}.info{margin-top:15px;padding:13px;background:#f8f1dc;border-left:4px solid #d6a125;border-radius:8px;line-height:1.45;font-size:14px}
+
+.services{background:#fff;margin:0 0 24px;border-radius:18px;box-shadow:0 8px 25px #00000010;overflow:hidden}.services-inner{padding:24px 20px}.services h2{margin:0 0 9px;font-size:24px}.services-intro{color:#555;line-height:1.5;margin:0 0 18px}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.service{background:#f7f7f4;border-radius:12px;padding:15px}.service b{display:block;margin-bottom:7px}.service span{display:block;color:#666;font-size:13px;line-height:1.4}.service-wa{display:inline-block;margin-top:17px;background:#171717;color:#fff;padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:900}@media(max-width:760px){.service-grid{grid-template-columns:1fr 1fr}.services h2{font-size:21px}}
+
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;padding:10px 14px;z-index:20}.bottom a{display:block;max-width:700px;margin:auto;background:#d6a125;color:#111;padding:14px;border-radius:11px;text-align:center;text-decoration:none;font-weight:900}
+footer{background:#111;color:#aaa;text-align:center;padding:28px 18px;margin-top:25px;font-size:13px}
+@media(max-width:760px){.catalog,.detail{grid-template-columns:1fr}.card-img{height:300px}.detail-img{height:auto;max-height:600px}.detail-body{padding:20px}.detail h2{font-size:28px}.grid{grid-template-columns:1fr}.hero h1{font-size:27px}}
+</style><style>
+.success-box{margin-top:18px;padding:18px;border-radius:14px;background:#f4fbf5;border:1px solid #b8dfbd;color:#183b1e;line-height:1.55}
+.order-confirm{background:#fff9e8;border-color:#e6cc73;color:#4a3a08}
+.success-box strong{display:block;font-size:17px;margin-bottom:8px}
+.success-box p{margin:7px 0}
+</style>
+  <meta name="google-site-verification" content="Xr_b9Emy3T80-eaIzQKQFSDLx3mnQV-Kp09WrR8YfkY" />
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"TINO-TECH","url":"https://tino-tech-boutique.netlify.app/","description":"Boutique en ligne au Bénin et services techniques en électronique et informatique, réparation et maintenance d’appareils électroniques, installations solaires et antennes.","areaServed":"Bénin","telephone":"+2290161898101","serviceType":["Réparation d’appareils électroniques","Maintenance électronique","Maintenance informatique","Installation solaire","Installation d’antennes"]}</script>
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"TINO-TECH",
+  "url":"https://tino-tech-boutique.netlify.app/",
+  "description":"Boutique en ligne TINO-TECH au Bénin : articles, accessoires et électronique."
+}</script>
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"TINO-TECH",
+  "url":"https://tino-tech-boutique.netlify.app/"
+}</script>
+</head>
+<body>
+<div class="top">🔥 PROMOTIONS TINO-TECH — Des prix réduits sur une sélection d’articles</div>
+<header><div class="nav"><a class="brand" href="./" aria-label="TINO-TECH accueil"><img src="/images/logo-tino-tech.png" alt="Logo TINO-TECH"><div class="logo">TINO<span>-TECH</span></div></a><a class="wa" id="headerWa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a></div></header>
+<section class="hero"><h1>Bienvenue dans la boutique TINO-TECH</h1><p>Articles disponibles en stock ou sur commande • Livraison • Paiement à la livraison</p></section>
+<main class="wrap">
+<section class="services"><div class="services-inner"><h2>🔧 TINO-TECH — Électronique, informatique & services techniques</h2><p class="services-intro">En plus de notre boutique en ligne, TINO-TECH vous accompagne au Bénin pour la réparation, la maintenance et l’installation de vos équipements.</p><div class="service-grid"><div class="service"><b>💻 Informatique</b><span>Maintenance et dépannage des équipements informatiques.</span></div><div class="service"><b>🔧 Réparation électronique</b><span>Diagnostic, réparation et maintenance de différents appareils électroniques.</span></div><div class="service"><b>☀️ Installations solaires</b><span>Installation et mise en service de systèmes solaires.</span></div><div class="service"><b>📡 Installations d’antennes</b><span>Installation, réglage et maintenance d’antennes et équipements associés.</span></div></div><a class="service-wa" id="serviceWa" href="#" target="_blank">💬 Demander un service sur WhatsApp</a></div></section>
+<div id="app"></div></main>
+<footer>© TINO-TECH — Votre solution technologique fiable et professionnelle. • <a href="/admin" style="color:#d6a125">Administration</a></footer>
+<div class="bottom"><a href="#produits">🛍️ VOIR LES ARTICLES</a></div>
+
+<script>
+const WA_NUMBER = "2290161898101";
+let products=[], qty=1;
+
+const money=n => new Intl.NumberFormat('fr-FR').format(n)+' F CFA';
+function statusHTML(p){
+  return p.statut==="commande"
+    ? `<span class="tag order">🟠 SUR COMMANDE</span><div class="statusbox order">⏳ Délai : ${p.delai}</div>`
+    : `<span class="tag stock">🟢 EN STOCK</span><div class="statusbox stock">📦 Disponible immédiatement</div>`;
+}
+function card(p){
+  return `<article class="card">
+    <img class="card-img" loading="lazy" decoding="async" src="${p.image}" alt="${p.nom}">
+    <div class="card-body">
+      ${p.nouveau?'<span class="tag new">NOUVEAU</span> ':''}${statusHTML(p)}
+      <div class="name">${p.nom}</div><div class="desc">${p.description}</div>${(p.couleurs&&p.couleurs.length)?`<div style="font-size:13px;margin-top:7px">🎨 ${p.couleurs.join(' • ')}</div>`:''}
+      <div class="prices"><span class="price">${money(p.prix)}</span><span class="old">${money(p.prixOriginal)}</span></div>
+      <a class="btn gold" href="?p=${encodeURIComponent(p.id)}">🛒 CLIQUER ICI POUR PASSER VOTRE COMMANDE</a>
+    </div>
+  </article>`;
+}
+function catalog(){
+  document.getElementById('app').innerHTML=`<section id="produits"><h2 class="section-title">Nos articles</h2><div class="catalog">${products.map(card).join('')}</div></section>`;
+}
+function detail(p){
+  qty=1;
+  document.getElementById('app').innerHTML=`<section class="detail">
+    <div><img id="mainPhoto" class="detail-img" loading="eager" decoding="async" src="${(p.images&&p.images[0])||p.image}" alt="${p.nom}"><div class="gallery">${((p.images&&p.images.length)?p.images:[p.image]).slice(0,3).map((im,i)=>`<img class="thumb ${i===0?'active':''}" loading="lazy" decoding="async" src="${im}" onclick="selectPhoto(${i}, this)" alt="Photo ${i+1}">`).join('')}</div></div>
+    <div class="detail-body">
+      <a class="back" href="./">← Retour aux articles</a>
+      ${p.nouveau?'<span class="tag new">NOUVEAU</span> ':''}
+      <h2>${p.nom}</h2><p class="desc">${p.description}</p>
+      <div class="prices"><span class="price">${money(p.prix)}</span><span class="old">${money(p.prixOriginal)}</span></div>
+      ${statusHTML(p)}${colorHTML(p)}
+      <ul class="features">${p.caracteristiques.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="qtyrow"><b>Quantité</b><div class="qty"><button onclick="changeQty(-1)">−</button><span id="qty">1</span><button onclick="changeQty(1)">+</button></div></div>
+      <div class="form">
+        <h3>📝 Commander</h3>
+        <div class="grid"><div><label>Nom *</label><input id="nom" placeholder="Votre nom"></div><div><label>Téléphone *</label><input id="tel" placeholder="Votre numéro" type="tel"></div></div>
+        <label>Adresse *</label><input id="adresse" placeholder="Quartier / lieu de livraison">
+        <div class="grid"><div><label>Ville *</label><input id="ville" placeholder="Votre ville"></div><div><label>Jour souhaité</label><input id="jour" placeholder="Ex. demain"></div></div>
+        <div class="total"><span>Total</span><span id="total">${money(p.prix)}</span></div>
+        <button class="btn gold" onclick="sendOrder('${p.id}')">✅ CONFIRMER VOTRE COMMANDE</button>
+        <div class="confirm-note">Après confirmation, votre commande sera préparée et les informations seront transmises à TINO-TECH sur WhatsApp.</div><div id="orderConfirmation"></div>
+        <div class="info">${p.statut==="commande" ? '<b>Article sur commande :</b> livraison 30 jours après la commande.' : '<b>Article en stock :</b> disponible immédiatement.'}<br>Paiement à la livraison.</div>
+      </div>
+    </div></section>`;
+}
+function colorHTML(p){if(!p.couleurs||!p.couleurs.length)return '';return `<div><b>🎨 Couleurs disponibles :</b><div class="colors">${p.couleurs.map((c,i)=>`<button class="colorBtn ${i===0?'active':''}" onclick="selectColor(this)">${c}</button>`).join('')}</div><input type="hidden" id="selectedColor" value="${p.couleurs[0]}"></div>`}
+function selectPhoto(i,el){const p=products.find(x=>x.id===new URLSearchParams(location.search).get('p'));const imgs=(p.images&&p.images.length)?p.images:[p.image];document.getElementById('mainPhoto').src=imgs[i]||imgs[0];document.querySelectorAll('.thumb').forEach(x=>x.classList.remove('active'));el.classList.add('active')}
+function selectColor(el){const x=document.getElementById('selectedColor');if(x)x.value=el.textContent.trim();document.querySelectorAll('.colorBtn').forEach(b=>b.classList.remove('active'));el.classList.add('active')}
+function changeQty(n){qty=Math.max(1,Math.min(20,qty+n));document.getElementById('qty').textContent=qty;const p=products.find(x=>x.id===new URLSearchParams(location.search).get('p'));document.getElementById('total').textContent=money(qty*p.prix);}
+function sendOrder(id){
+  const p=products.find(x=>x.id===id);
+  const nom=document.getElementById('nom').value.trim(),tel=document.getElementById('tel').value.trim(),adresse=document.getElementById('adresse').value.trim(),ville=document.getElementById('ville').value.trim(),jour=document.getElementById('jour').value.trim();
+  if(!nom||!tel||!adresse||!ville){alert('Veuillez remplir les champs obligatoires.');return}
+  const status=p.statut==="commande" ? "SUR COMMANDE — 30 jours après la commande" : "EN STOCK — disponible immédiatement";
+  const color=document.getElementById('selectedColor')?.value||'Non précisée';
+  const total=qty*p.prix;
+  const msg=`Bonjour TINO-TECH,%0AJe souhaite commander :%0A%0AArticle : ${p.nom}%0ACouleur : ${color}%0AQuantité : ${qty}%0ATotal : ${money(total)}%0AStatut : ${status}%0ANom : ${nom}%0ATéléphone : ${tel}%0AAdresse : ${adresse}%0AVille : ${ville}%0AJour souhaité : ${jour||"Non précisé"}`;
+  window.open(`https://wa.me/${WA_NUMBER}?text=${msg}`,'_blank');
+
+  const box=document.getElementById('orderConfirmation');
+  if(box){
+    if(p.statut==="commande"){
+      box.innerHTML=`<div class="success-box order-confirm">
+        <strong>✅ Nous avons reçu votre demande de commande.</strong>
+        <p>Merci de bien vouloir effectuer le paiement de la moitié de la somme afin de nous permettre de passer votre commande.</p>
+        <p><b>Montant à payer : ${money(total/2)}</b></p>
+        <p><b>Numéro : 01 50 87 66 10<br>Nom : Zounon Constantin</b></p>
+        <p>Vous pourrez régler le reste une fois votre colis arrivé.</p>
+        <p>Merci pour votre confiance et votre patience. 🙏</p>
+      </div>`;
+    } else {
+      box.innerHTML=`<div class="success-box">
+        <strong>✅ Votre commande a bien été préparée.</strong>
+        <p>Merci pour votre confiance. TINO-TECH vous contactera pour la suite.</p>
+      </div>`;
+    }
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+}
+async function init(){
+  document.getElementById('app').innerHTML='<div style="padding:40px 10px;text-align:center;color:#666">Chargement des articles…</div>';
+  try { const r=await fetch('/.netlify/functions/products', {cache:'no-store'}); const d=await r.json(); if(r.ok && Array.isArray(d.products)) products=d.products; else throw new Error('api'); } catch(e) { const r=await fetch('products.json', {cache:'no-store'}); products=await r.json(); }
+  const id=new URLSearchParams(location.search).get('p');
+  document.getElementById('headerWa').href=`https://wa.me/${WA_NUMBER}`; document.getElementById('serviceWa').href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Bonjour TINO-TECH, je souhaite demander un service technique.")}`;
+  if(id){const p=products.find(x=>x.id===id);p?detail(p):catalog()}else catalog();
+}
+init();
+</script>
+</body></html>
